@@ -1,4 +1,4 @@
-Work on the server was started after some of the work for the client was done. The overall process took around 10 days - from the 15th of October to the 25th of October. However due to experiencing some problems with github, a new repository was made to handle the code for the server in a more organized way. 
+Work on the server was started after some of the work for the client was done. The overall process took place from the 15th of October to the 25th of October. However due to experiencing some problems with github, a new repository was made to handle the code for the server in a more organized way. 
 
 **Sprint 1**
 For our first sprint, the goal for the server was to give access to all the clients and see if they can connect to the socket. We made comments that showed us when the clients were connected so we were able to continue working on the communication between server and client.
