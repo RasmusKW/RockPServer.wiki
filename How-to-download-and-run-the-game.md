@@ -6,6 +6,5 @@ How to download the game:
 
 How to run a game:
 1. Open the folder "Game"
-2. Select either 'Play alone' or 'Play with two friends'
-3. Click all the following files: Client1, Client2, Client3, Server. 
-4. Follow instructions from the console. 
+2. Click all the following files: Client1, Client2, Client3, Server. 
+3. Follow instructions from the console. 
